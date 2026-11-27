@@ -6,7 +6,7 @@ export const heroContent = {
   location: 'Erode, India',
   email: 'rkaviyapriya11@gmail.com',
   phone: '+91 96556 71039',
-  resumeUrl: '/src/assets/resume/Resume.pdf',
+  resumeUrl: '/Resume.pdf',
   socialLinks: [
     {
       label: 'GitHub',
